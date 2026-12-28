@@ -21,6 +21,6 @@ concurrency:
 
 jobs:
   deploy:
-    uses: shamoh/web-tvorba-engine/.github/workflows/site-deploy.yml@v8
+    uses: shamoh/web-tvorba-engine/.github/workflows/site-deploy.yml@v9
     with:
-      engine-ref: v8
+      engine-ref: v9
