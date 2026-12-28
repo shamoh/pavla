@@ -24,6 +24,6 @@ permissions:
 
 jobs:
   check:
-    uses: shamoh/web-tvorba-engine/.github/workflows/site-check.yml@v8
+    uses: shamoh/web-tvorba-engine/.github/workflows/site-check.yml@v9
     with:
-      engine-ref: v8
+      engine-ref: v9
